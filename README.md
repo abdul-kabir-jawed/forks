@@ -1,21 +1,21 @@
-# 🍴 Forks & Upstream Contributions
+# 🤝 Contributions
 
-Reference index of open-source repos I've forked and contributed to. This is an
-**index, not a code repo** — the actual forks live upstream. Kept here so
-contributions are easy to point to without cluttering my main profile.
+Open-source projects I've contributed to or actively reference. This is an **index**,
+not a code mirror — each row links to the upstream repo. (These are the upstream
+projects themselves, not forks in my account.)
 
-## Merged contributions
+## ✅ Merged contributions
 
-| Upstream | Contribution | Link |
-|----------|--------------|------|
-| **openai/openai-agents-python** | Merged PRs #1734, #1296 | https://github.com/openai/openai-agents-python |
+| Upstream | Contribution |
+|----------|--------------|
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | Merged PRs [#1734](https://github.com/openai/openai-agents-python/pull/1734), [#1296](https://github.com/openai/openai-agents-python/pull/1296) |
 
-## Forks I track / reference
+## 📚 Projects I reference / track
 
-| Repo | Why |
-|------|-----|
-| modelcontextprotocol | MCP spec reference |
-| n8n-docs | n8n workflow docs |
-| spec-kit | spec tooling reference |
+| Upstream | What it is |
+|----------|------------|
+| [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | Model Context Protocol specification |
+| [n8n-io/n8n-docs](https://github.com/n8n-io/n8n-docs) | n8n workflow automation documentation |
+| [github/spec-kit](https://github.com/github/spec-kit) | Spec-driven development toolkit |
 
-> Update this table as new forks/contributions land.
+> Update this as new contributions land.
